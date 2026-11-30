@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://axomrank.com/ahom-kingdom-history/sitemap.xml
+Sitemap: https://ahom.axomrank.com/sitemap.xml

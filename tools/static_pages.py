@@ -3,7 +3,7 @@ import html
 import json
 from urllib.parse import quote
 
-BASE = 'https://axomrank.com/ahom-kingdom-history/'
+BASE = 'https://ahom.axomrank.com/'
 
 
 def e(value):

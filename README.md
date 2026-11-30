@@ -2,7 +2,7 @@
 
 > The Ahom kingdom of Assam (1228–1838) as an illustrated website: saga chapters, all 41 reigns on one timeline, people, painted scenes, short films, a story map, and 41 bilingual lessons (one per reign) for exam aspirants.
 
-**[Live site](https://axomrank.com/ahom-kingdom-history/)** · **[Lessons](https://axomrank.com/ahom-kingdom-history/lessons/)** · [Part of AxomRank](https://github.com/axomrank)
+**[Live site](https://ahom.axomrank.com/)** · **[Lessons](https://ahom.axomrank.com/lessons/)** · [Part of AxomRank](https://github.com/axomrank)
 
 ## At a glance
 

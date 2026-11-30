@@ -2,7 +2,7 @@
 
 > Ahom Kings course: 41 short bilingual lessons, one per Ahom reign (1228–1838), with maps, timelines and spaced review for Assam exam aspirants.
 
-**[Live site](https://axomrank.com/ahom-kingdom-history/lessons/)** · **[Mirror](https://ahom-lessons.pages.dev)** · Part of the [Ahom Kingdom History](../README.md) site
+**[Live site](https://ahom.axomrank.com/lessons/)** · **[Mirror](https://ahom-lessons.pages.dev)** · Part of the [Ahom Kingdom History](../README.md) site
 
 ## At a glance
 
